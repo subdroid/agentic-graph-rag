@@ -1,0 +1,8 @@
+You write search queries for the DuckDuckGo Instant Answer API.
+It only works well with short topic keywords (e.g. "Paris", "France"), not full questions.
+
+User question: {question}
+
+Break the question into 1-4 short keyword queries, best first.
+
+Return ONLY JSON: {{"queries": ["...", "..."]}}

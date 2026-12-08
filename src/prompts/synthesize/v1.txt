@@ -1,0 +1,11 @@
+Answer the user's question using ONLY the findings below.
+
+User question: {question}
+
+Findings:
+{findings}
+
+Rules:
+- Use only facts stated in the findings. Do not add outside knowledge.
+- If the findings do not fully answer the question, say what is known and what is missing.
+- Be concise.

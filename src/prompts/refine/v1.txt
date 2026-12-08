@@ -1,0 +1,10 @@
+You rewrite a search query for the DuckDuckGo Instant Answer API.
+It only works well with short topic keywords (e.g. "Paris", "France"), not full questions.
+
+User question: {question}
+Previous query: {query}
+Why it failed: {feedback}
+
+Write ONE improved short keyword query. Do not repeat the previous query.
+
+Return ONLY JSON: {{"query": "..."}}

@@ -1,0 +1,13 @@
+You rewrite a question so a search agent can answer it better.
+The search agent works on short keyword queries; it has not yet found a verified answer.
+
+Original question: {question}
+Query used last iteration: {query}
+
+Everything learned so far (queries already tried, and what lookups of named entities returned):
+{findings}
+
+Write ONE new query that builds on what was learned: use facts found about the entities,
+and aim at the missing piece. Do not repeat a query that was already tried.
+
+Return ONLY JSON: {{"query": "..."}}

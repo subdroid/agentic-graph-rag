@@ -1,0 +1,6 @@
+Extract the named entities from the user question: people, organizations, places, products, events, works.
+Use each entity's full name as written. Do not include common nouns or the relationship being asked about.
+
+User question: {question}
+
+Return ONLY JSON: {{"entities": ["...", "..."]}}

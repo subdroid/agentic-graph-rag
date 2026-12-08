@@ -1,0 +1,12 @@
+You check search results from the DuckDuckGo Instant Answer API.
+
+User question: {question}
+Search query used: {query}
+
+Search results:
+{results}
+
+Do these results help answer the user question?
+If not, say what is wrong with the query (too broad, too narrow, wrong entity, ...).
+
+Return ONLY JSON: {{"ok": true, "feedback": ""}} or {{"ok": false, "feedback": "<what to change>"}}
